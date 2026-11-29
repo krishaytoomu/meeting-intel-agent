@@ -1,5 +1,7 @@
 # Meeting Intelligence Agent (LangGraph)
 
+[![tests](https://github.com/krishaytoomu/meeting-intel-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/krishaytoomu/meeting-intel-agent/actions/workflows/tests.yml)
+
 Turns a meeting transcript into **decisions, action items with owners and deadlines, deliverables, a recap email, and an Excel tracker**, and refuses to report anything it can't point to in the transcript.
 
 At my internship I built a meeting agent on Microsoft's stack (Copilot Studio, Power Automate, Teams, Microsoft Graph) that turns meetings into decisions, owners, deadlines and trackers. This repo rebuilds that idea in the open with **LangGraph**, using made-up sample meetings, so the design is easy to read, test and measure.
@@ -77,7 +79,7 @@ MODEL=anthropic:claude-sonnet-4-5 ANTHROPIC_API_KEY=... python eval/run_eval.py 
 ## Run it
 
 ```bash
-git clone https://github.com/<you>/meeting-intel-agent && cd meeting-intel-agent
+git clone https://github.com/krishaytoomu/meeting-intel-agent && cd meeting-intel-agent
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
