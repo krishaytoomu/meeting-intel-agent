@@ -1,0 +1,30 @@
+Title: Line 3 Downtime Review
+Date: 2026-11-18
+Attendees: Priya Shah, Marcus Lee, Dana Ortiz, Sam Okafor
+
+## Topic: Unplanned stops last week
+[00:00:05] Priya: Thanks for joining. Line 3 had four unplanned stops last week, and three of them were the same conveyor gearbox.
+[00:00:21] Marcus: The vibration sensor on that gearbox started trending up about six days before the first stop.
+[00:00:40] Dana: So we had warning and nobody saw it. The alert threshold is set way too high.
+[00:01:02] Priya: Agreed. We decided to lower the vibration alert threshold on the Line 3 gearboxes to the ISO warning level.
+[00:01:15] Marcus: I'll update the thresholds in the monitoring system by Friday.
+[00:01:30] Sam: Do we know if Line 4 has the same gearbox?
+[00:01:41] Dana: It does, two of them.
+[00:01:50] Priya: Sam, can you pull the last 90 days of vibration data for the Line 4 gearboxes by Wednesday.
+[00:02:05] Sam: Yes, I can do that.
+
+## Topic: Spare parts
+[00:02:20] Dana: We were out of the bearing kit for the second stop, which added eleven hours.
+[00:02:41] Priya: That's the real cost. We're going to keep two bearing kits on site for every critical gearbox.
+[00:02:58] Dana: I'll send the purchase request for six bearing kits by tomorrow.
+[00:03:15] Marcus: We should also check the other critical assets for the same gap.
+[00:03:30] Priya: Good idea. Dana will build a spare parts checklist for all critical assets by Dec 4.
+
+## Topic: Reporting
+[00:03:50] Sam: Leadership is going to ask about this at the monthly review.
+[00:04:05] Priya: Let's go with a one-page summary instead of the full deck this time.
+[00:04:18] Priya: I'll write the downtime summary report by next Tuesday and send it to this group first.
+[00:04:35] Marcus: Can someone add the gearbox alerts to the plant dashboard too?
+[00:04:46] Priya: Marcus, could you add the gearbox alerts to the plant dashboard by end of the week.
+[00:05:00] Marcus: Sure. And to confirm, I'll update the alert thresholds by Friday like I said.
+[00:05:12] Priya: Perfect. Thanks everyone.

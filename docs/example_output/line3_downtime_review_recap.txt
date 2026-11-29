@@ -1,0 +1,24 @@
+Subject: Recap - Line 3 Downtime Review (Nov 18, 2026)
+
+Hi Priya, Marcus, Dana, Sam,
+
+Here's what we decided and who owns what.
+
+DECISIONS
+  - We decided to lower the vibration alert threshold on the Line 3 gearboxes to the ISO warning level.
+  - We're going to keep two bearing kits on site for every critical gearbox.
+  - Let's go with a one-page summary instead of the full deck this time.
+
+ACTION ITEMS
+  - [Dana Ortiz] Send the purchase request for six bearing kits - due 2026-11-19
+  - [Marcus Lee] Update the thresholds in the monitoring system - due 2026-11-20
+  - [Marcus Lee] Add the gearbox alerts to the plant dashboard - due 2026-11-20
+  - [Priya Shah] Write the downtime summary report and send it to this group first - due 2026-11-24
+  - [Sam Okafor] Pull the last 90 days of vibration data for the Line 4 gearboxes - due 2026-11-25
+  - [Dana Ortiz] Build a spare parts checklist for all critical assets - due 2026-12-04
+
+DELIVERABLES
+  - Spare parts checklist (Dana Ortiz, 2026-12-04)
+  - Downtime summary report (Priya Shah, 2026-11-24)
+
+Reply if anything is missing or wrong.

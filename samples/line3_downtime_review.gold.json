@@ -1,0 +1,15 @@
+{
+  "decisions": [
+    "Lower the vibration alert threshold on the Line 3 gearboxes to the ISO warning level",
+    "Keep two bearing kits on site for every critical gearbox",
+    "Use a one-page summary instead of the full deck for the monthly review"
+  ],
+  "action_items": [
+    {"owner": "Marcus Lee", "task": "Update the vibration alert thresholds in the monitoring system", "due_date": "2026-11-20"},
+    {"owner": "Sam Okafor", "task": "Pull the last 90 days of vibration data for the Line 4 gearboxes", "due_date": "2026-11-25"},
+    {"owner": "Dana Ortiz", "task": "Send the purchase request for six bearing kits", "due_date": "2026-11-19"},
+    {"owner": "Dana Ortiz", "task": "Build a spare parts checklist for all critical assets", "due_date": "2026-12-04"},
+    {"owner": "Priya Shah", "task": "Write the downtime summary report and send it to the group", "due_date": "2026-11-24"},
+    {"owner": "Marcus Lee", "task": "Add the gearbox alerts to the plant dashboard", "due_date": "2026-11-20"}
+  ]
+}

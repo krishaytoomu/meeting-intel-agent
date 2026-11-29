@@ -1,0 +1,9 @@
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+pydantic>=2.0
+openpyxl>=3.1
+pytest>=8
+# pick one provider for LLM mode:
+langchain-anthropic>=1.0
+# langchain-openai>=1.0

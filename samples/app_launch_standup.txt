@@ -1,0 +1,18 @@
+Title: Mobile App Launch Sync
+Date: 2026-12-01
+Attendees: Jordan Kim, Alex Rivera, Taylor Brooks
+
+## Topic: Release blockers
+[00:00:03] Jordan: Two things are blocking the release: the login crash on Android 13 and the missing privacy policy link.
+[00:00:20] Alex: The crash is in the token refresh. I'll ship a fix for the Android login crash by Thursday.
+[00:00:38] Taylor: Legal sent the new privacy policy this morning.
+[00:00:47] Jordan: Taylor, can you add the privacy policy link to the settings screen by tomorrow.
+[00:01:00] Taylor: Will do.
+
+## Topic: Launch date
+[00:01:12] Alex: If the fix lands Thursday, QA needs at least two days.
+[00:01:25] Jordan: Then we agreed to move the launch to December 9.
+[00:01:40] Taylor: Should we tell the support team?
+[00:01:46] Jordan: Yes. I'll send the updated launch plan to support and marketing today.
+[00:02:00] Alex: Someone should probably look at crash reporting at some point.
+[00:02:10] Jordan: Let's leave that for after launch.

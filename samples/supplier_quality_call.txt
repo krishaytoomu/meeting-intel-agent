@@ -1,0 +1,20 @@
+Title: Supplier Quality Call - Housing Defects
+Date: 2026-11-24
+Attendees: Elena Novak, Ravi Patel, Chris Moreno
+
+## Topic: Defect rate
+[00:00:04] Elena: The cracked housings from the October lots are up to 3.1 percent. That's triple our limit.
+[00:00:19] Ravi: Our incoming inspection only samples five parts per lot, so we probably missed a lot of them.
+[00:00:33] Chris: That's on me then, I'll bump sampling to twenty parts per lot starting with Monday's delivery.
+[00:00:50] Elena: Good. And the supplier still hasn't sent their root cause.
+[00:01:02] Ravi: I can chase them. Is Thursday a reasonable ask for the 8D report?
+[00:01:14] Elena: Thursday is fine. Ravi owns getting the 8D from the supplier.
+
+## Topic: Containment
+[00:01:30] Chris: What do we do with the 4,000 housings already in the warehouse?
+[00:01:42] Elena: Quarantine all of it until we have the root cause. No exceptions.
+[00:01:55] Chris: Fine, the warehouse team can tag them today, I'll make sure it happens.
+[00:02:10] Ravi: Should we look at a second supplier?
+[00:02:18] Elena: Not yet. Let's revisit if the 8D isn't convincing.
+[00:02:30] Elena: Somebody needs to put together a cost impact estimate for leadership.
+[00:02:41] Ravi: Send it my way, I'll have numbers before the Friday staff meeting.

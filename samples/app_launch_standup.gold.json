@@ -1,0 +1,10 @@
+{
+  "decisions": [
+    "Move the launch to December 9"
+  ],
+  "action_items": [
+    {"owner": "Alex Rivera", "task": "Ship a fix for the Android login crash", "due_date": "2026-12-03"},
+    {"owner": "Taylor Brooks", "task": "Add the privacy policy link to the settings screen", "due_date": "2026-12-02"},
+    {"owner": "Jordan Kim", "task": "Send the updated launch plan to support and marketing", "due_date": "2026-12-01"}
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "decisions": [
+    {
+      "text": "We decided to lower the vibration alert threshold on the Line 3 gearboxes to the ISO warning level.",
+      "made_by": "Priya",
+      "evidence": "We decided to lower the vibration alert threshold on the Line 3 gearboxes to the ISO warning level.",
+      "topic": "Unplanned stops last week"
+    },
+    {
+      "text": "We're going to keep two bearing kits on site for every critical gearbox.",
+      "made_by": "Priya",
+      "evidence": "We're going to keep two bearing kits on site for every critical gearbox.",
+      "topic": "Spare parts"
+    },
+    {
+      "text": "Let's go with a one-page summary instead of the full deck this time.",
+      "made_by": "Priya",
+      "evidence": "Let's go with a one-page summary instead of the full deck this time.",
+      "topic": "Reporting"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Update the thresholds in the monitoring system",
+      "owner": "Marcus Lee",
+      "due": "Friday",
+      "due_date": "2026-11-20",
+      "evidence": "I'll update the thresholds in the monitoring system by Friday.",
+      "topic": "Unplanned stops last week"
+    },
+    {
+      "task": "Pull the last 90 days of vibration data for the Line 4 gearboxes",
+      "owner": "Sam Okafor",
+      "due": "Wednesday",
+      "due_date": "2026-11-25",
+      "evidence": "Sam, can you pull the last 90 days of vibration data for the Line 4 gearboxes by Wednesday.",
+      "topic": "Unplanned stops last week"
+    },
+    {
+      "task": "Send the purchase request for six bearing kits",
+      "owner": "Dana Ortiz",
+      "due": "tomorrow",
+      "due_date": "2026-11-19",
+      "evidence": "I'll send the purchase request for six bearing kits by tomorrow.",
+      "topic": "Spare parts"
+    },
+    {
+      "task": "Build a spare parts checklist for all critical assets",
+      "owner": "Dana Ortiz",
+      "due": "Dec 4",
+      "due_date": "2026-12-04",
+      "evidence": "Dana will build a spare parts checklist for all critical assets by Dec 4.",
+      "topic": "Spare parts"
+    },
+    {
+      "task": "Write the downtime summary report and send it to this group first",
+      "owner": "Priya Shah",
+      "due": "next Tuesday",
+      "due_date": "2026-11-24",
+      "evidence": "I'll write the downtime summary report by next Tuesday and send it to this group first.",
+      "topic": "Reporting"
+    },
+    {
+      "task": "Add the gearbox alerts to the plant dashboard",
+      "owner": "Marcus Lee",
+      "due": "end of the week",
+      "due_date": "2026-11-20",
+      "evidence": "Marcus, could you add the gearbox alerts to the plant dashboard by end of the week.",
+      "topic": "Reporting"
+    }
+  ],
+  "deliverables": [
+    {
+      "name": "Spare parts checklist",
+      "owner": "Dana Ortiz",
+      "due": "Dec 4",
+      "due_date": "2026-12-04",
+      "evidence": "Dana will build a spare parts checklist for all critical assets by Dec 4."
+    },
+    {
+      "name": "Downtime summary report",
+      "owner": "Priya Shah",
+      "due": "next Tuesday",
+      "due_date": "2026-11-24",
+      "evidence": "I'll write the downtime summary report by next Tuesday and send it to this group first."
+    }
+  ],
+  "needs_review": []
+}

@@ -1,0 +1,13 @@
+{
+  "decisions": [
+    "Increase incoming inspection sampling to twenty parts per lot",
+    "Quarantine all housings in the warehouse until the root cause is known",
+    "Do not pursue a second supplier yet; revisit if the 8D is not convincing"
+  ],
+  "action_items": [
+    {"owner": "Chris Moreno", "task": "Increase incoming inspection sampling to twenty parts per lot", "due_date": "2026-11-30"},
+    {"owner": "Ravi Patel", "task": "Get the 8D root cause report from the supplier", "due_date": "2026-11-26"},
+    {"owner": "Chris Moreno", "task": "Make sure the warehouse team tags the quarantined housings", "due_date": "2026-11-24"},
+    {"owner": "Ravi Patel", "task": "Put together a cost impact estimate for leadership", "due_date": "2026-11-27"}
+  ]
+}
